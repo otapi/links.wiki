@@ -2,10 +2,12 @@ Welcome to the links wiki!
 
 # Development
 ## Cloud
-### AI
-* GPT-3
 ### AWS
 * Create smart AWS diagrams [Cloudcraft](https://www.cloudcraft.co/)
+
+## AI
+### OpenAI
+* GPT-3
 
 ## Backend
 * Design and test REST API [Insomnia](https://insomnia.rest/)
