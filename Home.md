@@ -2,6 +2,8 @@ Welcome to the links wiki!
 
 # Development
 ## Cloud
+### AI
+* GPT-3
 ### AWS
 * Create smart AWS diagrams [Cloudcraft](https://www.cloudcraft.co/)
 
