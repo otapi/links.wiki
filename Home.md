@@ -13,7 +13,7 @@ Welcome to the links wiki!
 * Open source web design debug tools [ProjectVisBug](https://github.com/GoogleChromeLabs/ProjectVisBug)
 * Google font tester: [Font Flipper](https://fontflipper.com/upload)
 ### JavaScript
-* [find the cost of adding a npm package to your bundle](https://bundlephobia.com/)
+* find the cost of adding a npm package to your bundle [Bundle Phobia](https://bundlephobia.com/)
 
 # Design
 ## 2D
