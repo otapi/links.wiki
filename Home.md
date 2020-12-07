@@ -1,11 +1,17 @@
 Welcome to the links wiki!
 
 # Development
+## Programming
+### Training
+* [GeeksforGeeks](https://www.geeksforgeeks.org/)
+* Codeforces is a project joining people interested in and taking part in programming contests. On one hand, Codeforces is a social network dedicated to programming and programming contests. On the other hand, it is a platform where contests are held regularly, the participant's skills are reflected by their rating and the former contests can be used to prepare. [Codeforces](https://codeforces.com/)
 ## Cloud
 ### AWS
 * Create smart AWS diagrams [Cloudcraft](https://www.cloudcraft.co/)
 
 ## AI
+### Demos
+* [Growing Neural Cellular Automata](https://distill.pub/2020/growing-ca/)
 ### OpenAI
 * GPT-3
 
