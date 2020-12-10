@@ -45,4 +45,4 @@ Welcome to the links wiki!
 
 # Game
 ## Minecraft
-* optifine
+* [OptiFine is a Minecraft optimization mod](https://optifine.net)
