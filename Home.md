@@ -13,8 +13,10 @@ Welcome to the links wiki!
 ## AI
 ### Demos
 * [Growing Neural Cellular Automata](https://distill.pub/2020/growing-ca/)
-### OpenAI
+* [First Order Motion Model for Image Animation](https://aliaksandrsiarohin.github.io/first-order-model-website/) - [Github](https://github.com/AliaksandrSiarohin/first-order-model/blob/master/demo.ipynb)
+### Tools
 * GPT-3
+* [Hyperparameter Tuning for Keras and Pytorch models](https://www.wandb.com/articles/hyperparameter-tuning-as-easy-as-1-2-3)
 
 ## Backend
 * Design and test REST API [Insomnia](https://insomnia.rest/)
