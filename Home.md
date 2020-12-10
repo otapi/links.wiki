@@ -5,6 +5,10 @@ Welcome to the links wiki!
 ### Practicing
 * [GeeksforGeeks](https://www.geeksforgeeks.org/)
 * Codeforces is a project joining people interested in and taking part in programming contests. On one hand, Codeforces is a social network dedicated to programming and programming contests. On the other hand, it is a platform where contests are held regularly, the participant's skills are reflected by their rating and the former contests can be used to prepare. [Codeforces](https://codeforces.com/)
+### For Kids
+* [Scratch](https://scratch.mit.edu/)
+* [Code.org](https://code.org/)
+* [Coder Dojos](https://coderdojo.com)
 ## Cloud
 * [Compare AWS, Azure and GCP](https://cyberrubik.com/ultimate-cloud-services-comparison-2020-azure-vs-aws-vs-gcp/)
 ### AWS
@@ -27,6 +31,11 @@ Welcome to the links wiki!
 * Google font tester: [Font Flipper](https://fontflipper.com/upload)
 ### JavaScript
 * find the cost of adding a npm package to your bundle [Bundle Phobia](https://bundlephobia.com/)
+## Engines
+### PC/Gaming
+* [Godot engine: free and open source 2D and 3D game engine](https://godotengine.org/)
+### Mobile
+* [AppsGeyser: Free Android AppCreator](https://appsgeyser.com/)
 
 # Design
 ## 2D
