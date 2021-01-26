@@ -15,6 +15,7 @@ Welcome to the links wiki!
 * [Compare AWS, Azure and GCP](https://cyberrubik.com/ultimate-cloud-services-comparison-2020-azure-vs-aws-vs-gcp/)
 ### AWS
 * Create smart AWS diagrams [Cloudcraft](https://www.cloudcraft.co/)
+* Tutorial [AZ-900](https://marczak.io/az-900/)
 
 ## AI
 ### Demos
